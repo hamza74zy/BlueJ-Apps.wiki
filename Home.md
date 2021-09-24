@@ -1,8 +1,8 @@
 # Student Name: Amir Hamza
-## Student ID: {21911096}
+## Student ID: 21911096
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
-## Course: {Student Course}
-A paragraph of your interests in computing and why you enrolled in your course
+## Course: CS Computing
+My interest in computing is because I all ways wanted learn about computing and now I see my career in computing and I choose this course its to develop my skills.  
 ## CO452 Lesson : {Fri 9:00 Nick}
 1. [App21-01-Enrollments]()   
 2. [App21-02-Grades]()   
