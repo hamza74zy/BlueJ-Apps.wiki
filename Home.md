@@ -6,7 +6,7 @@ My interest in computing is because I all ways wanted learn about computing and 
 ## CO452 Lesson : {Fri 9:00 Nick}
 1. [App21-01-Enrollments](https://github.com/hamza74zy/BlueJ-Apps/wiki/App21-01)   
 2. [App21-02-Grades](https://github.com/hamza74zy/BlueJ-Apps/wiki/App21-02)   
-3. [App21-03-Products]()
+3. [App21-03-Products](https://github.com/hamza74zy/BlueJ-Apps/wiki/App21-03)
 4. [App21-04-Stock]()
 5. [App21-05-Songs]()
 5. [App21-06-Zuul]()
