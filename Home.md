@@ -3,7 +3,7 @@
 [Watch this Video on How to Create Your Wiki Pages](https://youtu.be/pGLc8avz4e8)
 ## Course: CS Computing
 My interest in computing is because I all ways wanted learn about computing and now I see my career in computing and I choose this course its to develop my skills.  
-## CO452 Lesson : {Fri 9:00 Andrew}
+## CO452 Lesson : Friday 10:00 - 13:00 with Andrew
 1. [App21-01-Enrollments](https://github.com/hamza74zy/BlueJ-Apps/wiki/App21-01)   
 2. [App21-02-Grades](https://github.com/hamza74zy/BlueJ-Apps/wiki/App21-02)   
 3. [App21-03-Products](https://github.com/hamza74zy/BlueJ-Apps/wiki/App21-03)
